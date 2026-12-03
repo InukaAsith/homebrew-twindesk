@@ -1,9 +1,9 @@
 cask "twindesk" do
   arch arm: "arm64", intel: "x64_Intel"
 
-  version "3.3.0"
-  sha256 arm:   "5e0ffcd0464e545cb19ea12cb3c1d7a9b555475ad8b4b6c7f710494fa55bdfae",
-         intel: "a3ce17a43614422fcd78d5d99ec266ed20ea8647173c205c476aaed682599566"
+  version "3.3.1"
+  sha256 arm:   "486a756d85fecd0f21a152296ec3dd9c36bc379252446bdb0f146e5f1eb2d54c",
+         intel: "594271c99904cb3e0212796a0986ea540948a9587bc61a319bc4bd43d7afc11a"
 
   url "https://github.com/InukaAsith/TwinDesk/releases/download/v#{version}/TwinDesk-#{version}-#{arch}.dmg"
   name "TwinDesk"
